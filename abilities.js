@@ -24,7 +24,7 @@
     "rating": 4,
     "num": 184,
     "desc": "This Pokemon's Normal-type moves become Flying-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
-    "shortDesc": "This Pokemon's Normal-type moves become Flying type and have 1.2x power."
+    "shortDesc": "This Pokemon's Normal-type moves become Flying type and have 1.2× power."
   },
   "aftermath": {
     "onDamagingHitOrder": 1,
@@ -32,7 +32,7 @@
     "name": "Aftermath",
     "rating": 2,
     "num": 106,
-    "desc": "If this Pokemon is knocked out with a contact move, that move's user loses 1/4 of its maximum HP, rounded down. If any active Pokemon has the Damp Ability, this effect is prevented.",
+    "desc": "If this Pokemon is knocked out with a contact move, that move's user loses 1/4 of its maximum HP, rounded down. This effect is prevented if the move's user has the Magic Guard Ability or if any active Pokemon has the Damp Ability.",
     "shortDesc": "If this Pokemon is KOed with a contact move, that move's user loses 1/4 its max HP."
   },
   "airlock": {
@@ -51,7 +51,7 @@
     "rating": 2.5,
     "num": 148,
     "desc": "The power of this Pokemon's move is multiplied by 1.3 if it is the last to move in a turn. Does not affect Doom Desire and Future Sight.",
-    "shortDesc": "This Pokemon's attacks have 1.3x power if it is the last to move in a turn."
+    "shortDesc": "This Pokemon's attacks have 1.3× power if it is the last to move in a turn."
   },
   "angerpoint": {
     "flags": {},
@@ -74,7 +74,7 @@
     "name": "Anticipation",
     "rating": 0.5,
     "num": 107,
-    "desc": "On switch-in, this Pokemon is alerted if any opposing Pokemon has an attack that is super effective against this Pokemon, or an OHKO move. This effect considers any move that deals direct damage as an attacking move of its respective type, Hidden Power counts as its determined type, and Judgment, Multi-Attack, Natural Gift, Revelation Dance, Techno Blast, and Weather Ball are considered Normal-type moves.",
+    "desc": "On switch-in, this Pokemon is alerted if any opposing Pokemon has an attacking move with a type that is super effective against this Pokemon, or any OHKO move. This effect considers Hidden Power to be its determined type, and every other move to be its original type.",
     "shortDesc": "On switch-in, this Pokemon shudders if any foe has a supereffective or OHKO move."
   },
   "arenatrap": {
@@ -143,7 +143,7 @@
     "rating": 1,
     "num": 188,
     "desc": "While this Pokemon is active, the effects of the Dark Aura and Fairy Aura Abilities are reversed, multiplying the power of Dark- and Fairy-type moves, respectively, by 3/4 instead of 1.33.",
-    "shortDesc": "While this Pokemon is active, the Dark Aura and Fairy Aura power modifier is 0.75x."
+    "shortDesc": "While this Pokemon is active, the Dark Aura and Fairy Aura power modifier is 0.75×."
   },
   "baddreams": {
     "onResidualOrder": 28,
@@ -195,8 +195,8 @@
     "name": "Battle Bond",
     "rating": 3.5,
     "num": 210,
-    "desc": "If this Pokemon is a Greninja, its Attack, Special Attack, and Speed are raised by 1 stage if it attacks and knocks out another Pokemon. This effect can only happen once per battle.",
-    "shortDesc": "After KOing a Pokemon: raises Attack, Sp. Atk, Speed by 1 stage. Once per battle."
+    "desc": "If this Pokemon is a Greninja, it transforms into Ash-Greninja if it attacks and knocks out another Pokemon. If this Pokemon is an Ash-Greninja, its Water Shuriken has 20 power and always hits three times.",
+    "shortDesc": "After KOing a Pokemon: becomes Ash-Greninja, Water Shuriken: 20 power, hits 3×."
   },
   "beadsofruin": {
     "flags": {},
@@ -240,7 +240,7 @@
     "rating": 2,
     "num": 66,
     "desc": "When this Pokemon has 1/3 or less of its maximum HP, rounded down, its offensive stat is multiplied by 1.5 while using a Fire-type attack.",
-    "shortDesc": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5x with Fire attacks."
+    "shortDesc": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Fire attacks."
   },
   "blazingsoul": {
     "onModifyAtkPriority": 5,
@@ -283,8 +283,8 @@
     "name": "Chlorophyll",
     "rating": 3,
     "num": 34,
-    "desc": "If Sunny Day is active, this Pokemon's Speed is doubled. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
-    "shortDesc": "If Sunny Day is active, this Pokemon's Speed is doubled."
+    "desc": "If Sun is active, this Pokemon's Speed is doubled. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+    "shortDesc": "If Sun is active, this Pokemon's Speed is doubled."
   },
   "clearbody": {
     "flags": {
@@ -456,15 +456,15 @@
     "rating": 3,
     "num": 186,
     "desc": "While this Pokemon is active, the power of Dark-type moves used by active Pokemon is multiplied by 1.33.",
-    "shortDesc": "While this Pokemon is active, a Dark move used by any Pokemon has 1.33x power."
+    "shortDesc": "While this Pokemon is active, a Dark move used by any Pokemon has 1.33× power."
   },
   "dauntlessshield": {
     "flags": {},
     "name": "Dauntless Shield",
     "rating": 3.5,
     "num": 235,
-    "desc": "On switch-in, this Pokemon's Defense is raised by 1 stage. Once per battle.",
-    "shortDesc": "On switch-in, this Pokemon's Defense is raised by 1 stage. Once per battle."
+    "desc": "On switch-in, this Pokemon's Defense is raised by 1 stage.",
+    "shortDesc": "On switch-in, this Pokemon's Defense is raised by 1 stage."
   },
   "dazzling": {
     "flags": {
@@ -499,7 +499,7 @@
     "name": "Delta Stream",
     "rating": 4,
     "num": 191,
-    "desc": "On switch-in, the weather becomes Delta Stream, which removes the weaknesses of the Flying type from Flying-type Pokemon. This weather remains in effect until this Ability is no longer active for any Pokemon, or the weather is changed by the Desolate Land or Primordial Sea Abilities.",
+    "desc": "On switch-in, the weather becomes Strong Winds, which removes the weaknesses of the Flying type from Flying-type Pokemon. This weather remains in effect until this Ability is no longer active for any Pokemon, or the weather is changed by the Desolate Land or Primordial Sea Abilities.",
     "shortDesc": "On switch-in, strong winds begin until this Ability is not active in battle."
   },
   "desolateland": {
@@ -507,7 +507,7 @@
     "name": "Desolate Land",
     "rating": 4.5,
     "num": 190,
-    "desc": "On switch-in, the weather becomes Desolate Land, which includes all the effects of Sunny Day and prevents damaging Water-type moves from executing. This weather remains in effect until this Ability is no longer active for any Pokemon, or the weather is changed by the Delta Stream or Primordial Sea Abilities.",
+    "desc": "On switch-in, the weather becomes Intense Sun, which includes all the effects of Sun and prevents damaging Water-type moves from executing. This weather remains in effect until this Ability is no longer active for any Pokemon, or the weather is changed by the Delta Stream or Primordial Sea Abilities.",
     "shortDesc": "On switch-in, extremely harsh sunlight begins until this Ability is not active in battle."
   },
   "disguise": {
@@ -525,8 +525,8 @@
     "name": "Disguise",
     "rating": 3.5,
     "num": 209,
-    "desc": "If this Pokemon is a Mimikyu, the first hit it takes in battle deals 0 neutral damage.",
-    "shortDesc": "(Mimikyu only) The first hit it takes is blocked."
+    "desc": "If this Pokemon is a Mimikyu, the first hit it takes in battle deals 0 neutral damage. Its disguise is then broken, it changes to Busted Form, and it loses 1/8 of its max HP. Confusion damage also breaks the disguise.",
+    "shortDesc": "(Mimikyu only) The first hit it takes is blocked, and it takes 1/8 HP damage instead."
   },
   "download": {
     "flags": {},
@@ -562,7 +562,7 @@
     "rating": 4,
     "num": 2,
     "desc": "On switch-in, this Pokemon summons Rain Dance.",
-    "shortDesc": "On switch-in, this Pokemon summons Rain Dance."
+    "shortDesc": "On switch-in, this Pokemon summons Rain."
   },
   "drought": {
     "flags": {},
@@ -570,7 +570,7 @@
     "rating": 4,
     "num": 70,
     "desc": "On switch-in, this Pokemon summons Sunny Day.",
-    "shortDesc": "On switch-in, this Pokemon summons Sunny Day."
+    "shortDesc": "On switch-in, this Pokemon summons Sun."
   },
   "dryskin": {
     "onSourceBasePowerPriority": 17,
@@ -580,8 +580,8 @@
     "name": "Dry Skin",
     "rating": 3,
     "num": 87,
-    "desc": "This Pokemon is immune to Water-type moves and restores 1/4 of its maximum HP, rounded down, when hit by a Water-type move. The power of Fire-type moves is multiplied by 1.25 when used on this Pokemon. At the end of each turn, this Pokemon restores 1/8 of its maximum HP, rounded down, if the weather is Rain Dance, and loses 1/8 of its maximum HP, rounded down, if the weather is Sunny Day. The weather effects are prevented if this Pokemon is holding a Utility Umbrella.",
-    "shortDesc": "This Pokemon is healed 1/4 by Water, 1/8 by Rain; is hurt 1.25x by Fire, 1/8 by Sun."
+    "desc": "This Pokemon is immune to Water-type moves and restores 1/4 of its maximum HP, rounded down, when hit by a Water-type move. The power of Fire-type moves is multiplied by 1.25 when used on this Pokemon. At the end of each turn, this Pokemon restores 1/8 of its maximum HP, rounded down, if the weather is Rain, and loses 1/8 of its maximum HP, rounded down, if the weather is Sun. The weather effects are prevented if this Pokemon is holding a Utility Umbrella.",
+    "shortDesc": "This Pokemon is healed 1/4 by Water, 1/8 by Rain; is hurt 1.25× by Fire, 1/8 by Sun."
   },
   "earlybird": {
     "flags": {},
@@ -710,7 +710,7 @@
     "rating": 3,
     "num": 187,
     "desc": "While this Pokemon is active, the power of Fairy-type moves used by active Pokemon is multiplied by 1.33.",
-    "shortDesc": "While this Pokemon is active, a Fairy move used by any Pokemon has 1.33x power."
+    "shortDesc": "While this Pokemon is active, a Fairy move used by any Pokemon has 1.33× power."
   },
   "filter": {
     "flags": {
@@ -737,7 +737,7 @@
     "rating": 2,
     "num": 138,
     "desc": "While this Pokemon is burned, the power of its special attacks is multiplied by 1.5.",
-    "shortDesc": "While this Pokemon is burned, its special attacks have 1.5x power."
+    "shortDesc": "While this Pokemon is burned, its special attacks have 1.5× power."
   },
   "flashfire": {
     "condition": {
@@ -751,8 +751,8 @@
     "name": "Flash Fire",
     "rating": 3.5,
     "num": 18,
-    "desc": "This Pokemon is immune to Fire-type moves. The first time it is hit by a Fire-type move, its offensive stat is multiplied by 1.5 while using a Fire-type attack as long as it remains active and has this Ability. If this Pokemon is frozen, it cannot be defrosted by Fire-type attacks. Outside of battle, if the leading Pokemon in at the front of the party, this increases the likeliness of fire type Pokemon by 50%.",
-    "shortDesc": "This Pokemon's Fire attacks do 1.5x damage if hit by one Fire move; Fire immunity."
+    "desc": "This Pokemon is immune to Fire-type moves. The first time it is hit by a Fire-type move, its offensive stat is multiplied by 1.5 while using a Fire-type attack as long as it remains active and has this Ability. If this Pokemon is frozen, it cannot be defrosted by Fire-type attacks.",
+    "shortDesc": "This Pokemon's Fire attacks do 1.5× damage if hit by one Fire move; Fire immunity."
   },
   "floralpayload": {
     "onModifyAtkPriority": 5,
@@ -777,8 +777,8 @@
     "name": "Flower Gift",
     "rating": 1,
     "num": 122,
-    "desc": "If this Pokemon is a Cherrim and Sunny Day is active, it changes to Sunshine Form and the Attack and Special Defense of it and its allies are multiplied by 1.5. These effects are prevented if the Pokemon is holding a Utility Umbrella.",
-    "shortDesc": "If user is Cherrim and Sunny Day is active, it and allies' Attack and Sp. Def are 1.5x."
+    "desc": "If this Pokemon is a Cherrim and Sun is active, it changes to Sunshine Form and the Attack and Special Defense of it and its allies are multiplied by 1.5. These effects are prevented if the Pokemon is holding a Utility Umbrella.",
+    "shortDesc": "If user is Cherrim and Sun is active, it and allies' Attack and Sp. Def are 1.5×."
   },
   "flowerveil": {
     "flags": {
@@ -798,7 +798,7 @@
     "rating": 3.5,
     "num": 218,
     "desc": "This Pokemon receives 1/2 damage from contact moves, but double damage from Fire moves.",
-    "shortDesc": "This Pokemon takes 1/2 damage from contact moves, 2x damage from Fire moves."
+    "shortDesc": "This Pokemon takes 1/2 damage from contact moves, 2× damage from Fire moves."
   },
   "forecast": {
     "flags": {
@@ -810,7 +810,7 @@
     "name": "Forecast",
     "rating": 2,
     "num": 59,
-    "desc": "If this Pokemon is a Castform, its type changes to the current weather condition's type, except Sandstorm. This effect is prevented if this Pokemon is holding a Utility Umbrella and the weather is Rain Dance or Sunny Day.",
+    "desc": "If this Pokemon is a Castform, its type changes to the current weather condition's type, except Sandstorm. This effect is prevented if this Pokemon is holding a Utility Umbrella and the weather is Rain or Sun.",
     "shortDesc": "Castform's type changes to the current weather condition's type, except Sandstorm."
   },
   "forewarn": {
@@ -864,7 +864,7 @@
     "rating": 1.5,
     "num": 177,
     "desc": "Its Flying-type moves have their priority increased by 1.",
-    "shortDesc": "Its Flying-type moves have their priority increased by 1."
+    "shortDesc": "If this Pokemon is at full HP, its Flying-type moves have their priority increased by 1."
   },
   "galvanize": {
     "onModifyTypePriority": -1,
@@ -874,7 +874,7 @@
     "rating": 4,
     "num": 206,
     "desc": "This Pokemon's Normal-type moves become Electric-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
-    "shortDesc": "This Pokemon's Normal-type moves become Electric type and have 1.2x power."
+    "shortDesc": "This Pokemon's Normal-type moves become Electric type and have 1.2× power."
   },
   "gluttony": {
     "flags": {},
@@ -909,7 +909,7 @@
     "rating": 4.5,
     "num": 255,
     "desc": "This Pokemon's Attack is multiplied by 1.5, but it can only select the first move it executes. These effects are prevented while this Pokemon is Dynamaxed.",
-    "shortDesc": "This Pokemon's Attack is 1.5x, but it can only select the first move it executes."
+    "shortDesc": "This Pokemon's Attack is 1.5×, but it can only select the first move it executes."
   },
   "grasspelt": {
     "onModifyDefPriority": 6,
@@ -975,7 +975,7 @@
     "rating": 3.5,
     "num": 62,
     "desc": "If this Pokemon has a non-volatile status condition, its Attack is multiplied by 1.5. This Pokemon's physical attacks ignore the burn effect of halving damage.",
-    "shortDesc": "If this Pokemon is statused, its Attack is 1.5x; ignores burn halving physical damage."
+    "shortDesc": "If this Pokemon is statused, its Attack is 1.5×; ignores burn halving physical damage."
   },
   "hadronengine": {
     "onModifySpAPriority": 5,
@@ -993,7 +993,7 @@
     "name": "Harvest",
     "rating": 2.5,
     "num": 139,
-    "desc": "If the last item this Pokemon used is a Berry, there is a 50% chance it gets restored at the end of each turn. If Sunny Day is active, this chance is 100%. Outside of battle, if the leading Pokemon in at the front of the party, this increases the likeliness of grass type Pokemon by 50%.",
+    "desc": "If the last item this Pokemon used is a Berry, there is a 50% chance it gets restored at the end of each turn. If Sun is active, this chance is 100%.",
     "shortDesc": "If last item used is a Berry, 50% chance to restore it each end of turn. 100% in Sun."
   },
   "healer": {
@@ -1003,8 +1003,8 @@
     "name": "Healer",
     "rating": 0,
     "num": 131,
-    "desc": "35% chance this Pokemon's ally has its non-volatile status condition cured at the end of each turn.",
-    "shortDesc": "35% chance this Pokemon's ally has its status cured at the end of each turn."
+    "desc": "30% chance this Pokemon's ally has its non-volatile status condition cured at the end of each turn.",
+    "shortDesc": "30% chance this Pokemon's ally has its status cured at the end of each turn."
   },
   "heartboost": {
     "onResidualOrder": 5,
@@ -1025,8 +1025,8 @@
     "name": "Heatproof",
     "rating": 2,
     "num": 85,
-    "desc": "If a Pokemon uses a Fire-type attack against this Pokemon, that Pokemon's offensive stat is halved when calculating the damage to this Pokemon. This Pokemon takes half of the usual burn damage, rounded down.",
-    "shortDesc": "Fire damage against this Pokemon is dealt with 1/2 offensive stat; 1/2 burn damage."
+    "desc": "The power of Fire-type attacks against this Pokemon is halved. This Pokemon takes half of the usual burn damage, rounded down.",
+    "shortDesc": "The power of Fire-type attacks against this Pokemon is halved; burn damage halved."
   },
   "heatedrush": {
     "flags": {},
@@ -1097,7 +1097,7 @@
     "rating": 3.5,
     "num": 55,
     "desc": "This Pokemon's Attack is multiplied by 1.5 and the accuracy of its physical attacks is multiplied by 0.8.",
-    "shortDesc": "This Pokemon's Attack is 1.5x and accuracy of its physical attacks is 0.8x."
+    "shortDesc": "This Pokemon's Attack is 1.5× and accuracy of its physical attacks is 0.8×."
   },
   "hydration": {
     "onResidualOrder": 5,
@@ -1106,8 +1106,8 @@
     "name": "Hydration",
     "rating": 1.5,
     "num": 93,
-    "desc": "This Pokemon has its non-volatile status condition cured at the end of each turn if Rain Dance is active. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
-    "shortDesc": "This Pokemon has its status cured at the end of each turn if Rain Dance is active."
+    "desc": "This Pokemon has its non-volatile status condition cured at the end of each turn if Rain is active. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+    "shortDesc": "This Pokemon has its status cured at the end of each turn if Rain is active."
   },
   "hypercutter": {
     "flags": {
@@ -1124,8 +1124,8 @@
     "name": "Ice Body",
     "rating": 1,
     "num": 115,
-    "desc": "If Snow is active, this Pokemon restores 1/16 of its maximum HP, rounded down, at the end of each turn. 30% chance to inflict frostbite when using special moves.",
-    "shortDesc": "If Snow is active, this Pokemon heals 1/16 of its max HP each turn."
+    "desc": "If Hail is active, this Pokemon restores 1/16 of its maximum HP, rounded down, at the end of each turn. This Pokemon takes no damage from Hail.",
+    "shortDesc": "If Hail is active, this Pokemon heals 1/16 of its max HP each turn; immunity to Hail."
   },
   "iceface": {
     "onDamagePriority": 1,
@@ -1142,8 +1142,8 @@
     "name": "Ice Face",
     "rating": 3,
     "num": 248,
-    "desc": "If this Pokemon is an Eiscue, the first physical hit it takes in battle deals 0 neutral damage. Its ice face is then broken and it changes forme to Noice Face. Eiscue regains its Ice Face forme when Snow begins or when Eiscue switches in while Snow is active. Confusion damage also breaks the ice face.",
-    "shortDesc": "If Eiscue, the first physical hit it takes deals 0 damage. Effect is restored in Snow."
+    "desc": "If this Pokemon is an Eiscue, the first physical hit it takes in battle deals 0 neutral damage. Its ice face is then broken and it changes forme to Noice Face. Eiscue regains its Ice Face forme when Hail begins or when Eiscue switches in while Hail is active. Confusion damage also breaks the ice face.",
+    "shortDesc": "If Eiscue, the first physical hit it takes deals 0 damage. This effect is restored in Hail."
   },
   "icescales": {
     "flags": {
@@ -1162,8 +1162,8 @@
     "name": "Illuminate",
     "rating": 0.5,
     "num": 35,
-   "desc": "On switch-in, this Pokemon lowers the Special Attack of opposing Pokemon by 1 stage. Pokemon with the Inner Focus, Oblivious, Own Tempo, or Scrappy Abilities and Pokemon behind a substitute are immune.",
-    "shortDesc": "On switch-in, this Pokemon lowers the Special Attack of opponents by 1 stage."
+    "desc": "No competitive use.",
+    "shortDesc": "No competitive use."
   },
   "illusion": {
     "flags": {
@@ -1226,8 +1226,8 @@
     "name": "Inner Focus",
     "rating": 1,
     "num": 39,
-    "desc": "This Pokemon cannot be made to flinch. This Pokemon is immune to the effect of the Intimidate and Illuminate Abilities.",
-    "shortDesc": "This Pokemon cannot be made to flinch. Immune to Intimidate and Illuminate."
+    "desc": "This Pokemon cannot be made to flinch. This Pokemon is immune to the effect of the Intimidate Ability.",
+    "shortDesc": "This Pokemon cannot be made to flinch. Immune to Intimidate."
   },
   "insomnia": {
     "flags": {
@@ -1252,8 +1252,8 @@
     "name": "Intrepid Sword",
     "rating": 4,
     "num": 234,
-    "desc": "On switch-in, this Pokemon's Attack is raised by 1 stage. Once per battle.",
-    "shortDesc": "On switch-in, this Pokemon's Attack is raised by 1 stage. Once per battle."
+    "desc": "On switch-in, this Pokemon's Attack is raised by 1 stage.",
+    "shortDesc": "On switch-in, this Pokemon's Attack is raised by 1 stage."
   },
   "ironbarbs": {
     "onDamagingHitOrder": 1,
@@ -1271,7 +1271,7 @@
     "rating": 3,
     "num": 89,
     "desc": "This Pokemon's punch-based attacks have their power multiplied by 1.2.",
-    "shortDesc": "This Pokemon's punch-based attacks have 1.2x power."
+    "shortDesc": "This Pokemon's punch-based attacks have 1.2× power. Sucker Punch is not boosted."
   },
   "justified": {
     "flags": {},
@@ -1306,8 +1306,8 @@
     "name": "Leaf Guard",
     "rating": 0.5,
     "num": 102,
-    "desc": "If Sunny Day is active, this Pokemon cannot become affected by a non-volatile status condition or Yawn, and Rest will fail for it. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
-    "shortDesc": "If Sunny Day is active, this Pokemon cannot be statused and Rest will fail for it."
+    "desc": "If Sun is active, this Pokemon cannot become affected by a non-volatile status condition or Yawn, and Rest will fail for it. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+    "shortDesc": "If Sun is active, this Pokemon cannot be statused and Rest will fail for it."
   },
   "levitate": {
     "flags": {
@@ -1324,8 +1324,8 @@
     "name": "Libero",
     "rating": 4,
     "num": 236,
-    "desc": "This Pokemon's type changes to match the type of the move it is about to use. This effect comes after all effects that change a move's type. This effect can only happen once per switch-in, and only if this Pokemon is not Terastallized.",
-    "shortDesc": "This Pokemon's type changes to the type of the move it is using. Once per switch-in."
+    "desc": "This Pokemon's type changes to match the type of the move it is about to use. This effect comes after all effects that change a move's type.",
+    "shortDesc": "This Pokemon's type changes to match the type of the move it is about to use."
   },
   "lightmetal": {
     "flags": {
@@ -1442,7 +1442,7 @@
     "name": "Magician",
     "rating": 1,
     "num": 170,
-    "desc": "If this Pokemon has no item, it steals the item off a Pokemon it hits with an attack. Does not affect Doom Desire and Future Sight.",
+    "desc": "If this Pokemon has no item, it steals the item off a Pokemon it hits with an attack. Does not affect Doom Desire and Future Sight. If multiple targets are hit by an attack the item is stolen from the fastest Pokemon, while considering the effect of Trick Room and prioritizing opposing Pokemon before allies.",
     "shortDesc": "If this Pokemon has no item, it steals the item off a Pokemon it hits with an attack."
   },
   "magmaarmor": {
@@ -1460,7 +1460,7 @@
     "name": "Magnet Pull",
     "rating": 4,
     "num": 42,
-    "desc": "Prevents opposing Steel-type Pokemon from choosing to switch out, unless they are holding a Shed Shell or are a Ghost type. Outside of battle, if the leading Pokemon in at the front of the party, this increases the likeliness of steel type Pokemon by 50%.",
+    "desc": "Prevents opposing Steel-type Pokemon from choosing to switch out, unless they are holding a Shed Shell or are a Ghost type.",
     "shortDesc": "Prevents opposing Steel-type Pokemon from choosing to switch out."
   },
   "marvelscale": {
@@ -1481,7 +1481,7 @@
     "rating": 3,
     "num": 178,
     "desc": "This Pokemon's pulse moves have their power multiplied by 1.5. Heal Pulse restores 3/4 of a target's maximum HP, rounded half down.",
-    "shortDesc": "This Pokemon's pulse moves have 1.5x power. Heal Pulse heals 3/4 target's max HP."
+    "shortDesc": "This Pokemon's pulse moves have 1.5× power. Heal Pulse heals 3/4 target's max HP."
   },
   "megasol": {
     "flags": {},
@@ -1525,7 +1525,7 @@
     "rating": 0,
     "num": 58,
     "desc": "If an active ally has this Ability or the Plus Ability, this Pokemon's Special Attack is multiplied by 1.5.",
-    "shortDesc": "If an active ally has this Ability or the Plus Ability, this Pokemon's Sp. Atk is 1.5x."
+    "shortDesc": "If an active ally has this Ability or the Plus Ability, this Pokemon's Sp. Atk is 1.5×."
   },
   "mirrorarmor": {
     "flags": {
@@ -1550,7 +1550,7 @@
     "name": "Mold Breaker",
     "rating": 3,
     "num": 104,
-    "desc": "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Armor Tail, Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Earth Eater, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Good as Gold, Grass Pelt, Guard Dog, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Illuminate, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mind's Eye, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Purifying Salt, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Tera Shell, Thermal Exchange, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, Well-Baked Body, White Smoke, Wind Rider, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
+    "desc": "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Grass Pelt, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
     "shortDesc": "This Pokemon's moves and their effects ignore the Abilities of other Pokemon."
   },
   "moody": {
@@ -1570,8 +1570,8 @@
     "name": "Motor Drive",
     "rating": 3,
     "num": 78,
-    "desc": "This Pokemon's Speed is raised 1 stage after it is damaged by a Electric-type move. This Pokemon cannot be paralyzed. Gaining this Ability while paralyzed cures it.",
-    "shortDesc": "This Pokemon's Speed is raised by 1 when damaged by Electric moves; can't be paralyzed."
+    "desc": "This Pokemon is immune to Electric-type moves and raises its Speed by 1 stage when hit by an Electric-type move.",
+    "shortDesc": "This Pokemon's Speed is raised 1 stage if hit by an Electric move; Electric immunity."
   },
   "moxie": {
     "flags": {},
@@ -1611,7 +1611,7 @@
     "name": "Mummy",
     "rating": 2,
     "num": 152,
-    "desc": "Pokemon making contact with this Pokemon have their Ability changed to Mummy. Does not affect Pokemon with the As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Mummy, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Zen Mode, or Zero to Hero Abilities.",
+    "desc": "Pokemon making contact with this Pokemon have their Ability changed to Mummy. Does not affect Pokemon with the As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Mummy, Power Construct, RKS System, Schooling, Shields Down, Stance Change, or Zen Mode Abilities.",
     "shortDesc": "Pokemon making contact with this Pokemon have their Ability changed to Mummy."
   },
   "myceliummight": {
@@ -1637,7 +1637,7 @@
     "rating": 2.5,
     "num": 233,
     "desc": "This Pokemon's attacks that are super effective against the target have their damage multiplied by 1.25.",
-    "shortDesc": "This Pokemon's attacks that are super effective against the target do 1.25x damage."
+    "shortDesc": "This Pokemon's attacks that are super effective against the target do 1.25× damage."
   },
   "neutralizinggas": {
     "flags": {
@@ -1651,7 +1651,7 @@
     "name": "Neutralizing Gas",
     "rating": 3.5,
     "num": 256,
-    "desc": "While this Pokemon is active, Abilities have no effect. This Ability activates before hazards and other Abilities take effect. Does not affect the As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Neutralizing Gas, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Zen Mode, or Zero to Hero Abilities.",
+    "desc": "While this Pokemon is active, Abilities have no effect. This Ability activates before hazards and other Abilities take effect. Does not affect the As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Neutralizing Gas, Power Construct, RKS System, Schooling, Shields Down, Stance Change, or Zen Mode Abilities.",
     "shortDesc": "While this Pokemon is active, Abilities have no effect."
   },
   "noguard": {
@@ -1671,7 +1671,7 @@
     "rating": 0,
     "num": 96,
     "desc": "This Pokemon's moves are changed to be Normal type and have their power multiplied by 1.2. This effect comes before other effects that change a move's type.",
-    "shortDesc": "This Pokemon's moves are changed to be Normal type and have 1.2x power."
+    "shortDesc": "This Pokemon's moves are changed to be Normal type and have 1.2× power."
   },
   "oblivious": {
     "flags": {
@@ -1680,8 +1680,8 @@
     "name": "Oblivious",
     "rating": 1.5,
     "num": 12,
-    "desc": "This Pokemon cannot be infatuated or taunted. Gaining this Ability while infatuated or taunted cures it. This Pokemon is immune to the effect of the Intimidate and Illuminate Abilities.",
-    "shortDesc": "This Pokemon cannot be infatuated or taunted. Immune to Intimidate and Illuminate."
+    "desc": "This Pokemon cannot be infatuated or taunted. Gaining this Ability while infatuated or taunted cures it. This Pokemon is immune to the effect of the Intimidate Ability.",
+    "shortDesc": "This Pokemon cannot be infatuated or taunted. Immune to Intimidate."
   },
   "opportunist": {
     "flags": {},
@@ -1708,8 +1708,8 @@
     "name": "Overcoat",
     "rating": 2,
     "num": 142,
-    "desc": "This Pokemon is immune to powder moves, damage from Sandstorm, and the effects of Rage Powder and the Effect Spore Ability.",
-    "shortDesc": "This Pokemon is immune to powder moves, Sandstorm damage, and Effect Spore."
+    "desc": "This Pokemon is immune to powder moves, damage from Sandstorm or Hail, and the effects of Rage Powder and the Effect Spore Ability.",
+    "shortDesc": "This Pokemon is immune to powder moves, Sandstorm or Hail damage, Effect Spore."
   },
   "overgrow": {
     "onModifyAtkPriority": 5,
@@ -1719,7 +1719,7 @@
     "rating": 2,
     "num": 65,
     "desc": "When this Pokemon has 1/3 or less of its maximum HP, rounded down, its offensive stat is multiplied by 1.5 while using a Grass-type attack.",
-    "shortDesc": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5x with Grass attacks."
+    "shortDesc": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Grass attacks."
   },
   "owntempo": {
     "flags": {
@@ -1728,15 +1728,15 @@
     "name": "Own Tempo",
     "rating": 1.5,
     "num": 20,
-    "desc": "This Pokemon cannot be confused. Gaining this Ability while confused cures it. This Pokemon is immune to the effect of the Intimidate and Illuminate Abilities.",
-    "shortDesc": "This Pokemon cannot be confused. Immune to Intimidate and Illuminate."
+    "desc": "This Pokemon cannot be confused. Gaining this Ability while confused cures it. This Pokemon is immune to the effect of the Intimidate Ability.",
+    "shortDesc": "This Pokemon cannot be confused. Immune to Intimidate."
   },
   "parentalbond": {
     "flags": {},
     "name": "Parental Bond",
     "rating": 4.5,
     "num": 185,
-    "desc": "This Pokemon's damaging moves become multi-hit moves that hit twice. The second hit has its damage quartered. Does not affect Doom Desire, Dragon Darts, Dynamax Cannon, Endeavor, Explosion, Final Gambit, Fling, Future Sight, Ice Ball, Rollout, Self-Destruct, any multi-hit move, any move that has multiple targets, or any two-turn move.",
+    "desc": "This Pokemon's damaging moves become multi-hit moves that hit twice. The second hit has its damage quartered. Does not affect Doom Desire, Dragon Darts, Dynamax Cannon, Endeavor, Explosion, Final Gambit, Fling, Future Sight, Ice Ball, Rollout, Self-Destruct, any multi-hit move, any move that has multiple targets, any two-turn move, or any Max Move.",
     "shortDesc": "This Pokemon's damaging moves hit twice. The second hit has its damage quartered."
   },
   "pastelveil": {
@@ -1772,7 +1772,7 @@
     "name": "Pickup",
     "rating": 0.5,
     "num": 53,
-    "desc": "If this Pokemon has no item, it finds one used by an adjacent Pokemon this turn.",
+    "desc": "At the end of each turn, if this Pokemon is not holding an item and at least one adjacent Pokemon used an item during this turn, one of those Pokemon is selected at random and this Pokemon obtains that Pokemon's last used item. An item is not considered the last used if it was a popped Air Balloon, if the item was picked up by another Pokemon with this Ability, or if the item was lost to Bug Bite, Corrosive Gas, Covet, Incinerate, Knock Off, Pluck, or Thief. Items thrown with Fling can be picked up.",
     "shortDesc": "If this Pokemon has no item, it finds one used by an adjacent Pokemon this turn."
   },
   "piercingdrill": {
@@ -1791,7 +1791,7 @@
     "rating": 4,
     "num": 182,
     "desc": "This Pokemon's Normal-type moves become Fairy-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
-    "shortDesc": "This Pokemon's Normal-type moves become Fairy type and have 1.2x power."
+    "shortDesc": "This Pokemon's Normal-type moves become Fairy type and have 1.2× power."
   },
   "plus": {
     "onModifySpAPriority": 5,
@@ -1800,7 +1800,7 @@
     "rating": 0,
     "num": 57,
     "desc": "If an active ally has this Ability or the Minus Ability, this Pokemon's Special Attack is multiplied by 1.5.",
-    "shortDesc": "If an active ally has this Ability or the Minus Ability, this Pokemon's Sp. Atk is 1.5x."
+    "shortDesc": "If an active ally has this Ability or the Minus Ability, this Pokemon's Sp. Atk is 1.5×."
   },
   "poisonheal": {
     "onDamagePriority": 1,
@@ -1867,7 +1867,7 @@
     "name": "Power of Alchemy",
     "rating": 0,
     "num": 223,
-    "desc": "This Pokemon copies the Ability of an ally that faints. Abilities that cannot be copied are As One, Battle Bond, Comatose, Commander, Disguise, Embody Aspect, Flower Gift, Forecast, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Poison Puppeteer, Power Construct, Power of Alchemy, Protosynthesis, Quark Drive, Receiver, RKS System, Schooling, Shields Down, Stance Change, Tera Shell, Tera Shift, Teraform Zero, Trace, Wonder Guard, Zen Mode, and Zero to Hero.",
+    "desc": "This Pokemon copies the Ability of an ally that faints. Abilities that cannot be copied are As One, Battle Bond, Comatose, Disguise, Flower Gift, Forecast, Gulp Missile, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Power Construct, Power of Alchemy, Receiver, RKS System, Schooling, Shields Down, Stance Change, Trace, Wonder Guard, and Zen Mode.",
     "shortDesc": "This Pokemon copies the Ability of an ally that faints."
   },
   "powerspot": {
@@ -1892,7 +1892,7 @@
     "name": "Pressure",
     "rating": 2.5,
     "num": 46,
-    "desc": "If this Pokemon is the target of an opposing Pokemon's move, that move loses one additional PP. Imprison, Snatch, and Tera Blast also lose one additional PP when used by an opposing Pokemon, but Sticky Web does not.",
+    "desc": "If this Pokemon is the target of an opposing Pokemon's move, that move loses one additional PP. Imprison and Snatch also lose one additional PP when used by an opposing Pokemon, but Sticky Web does not.",
     "shortDesc": "If this Pokemon is the target of a foe's move, that move loses one additional PP."
   },
   "primordialsea": {
@@ -1900,7 +1900,7 @@
     "name": "Primordial Sea",
     "rating": 4.5,
     "num": 189,
-    "desc": "On switch-in, the weather becomes Primordial Sea, which includes all the effects of Rain Dance and prevents damaging Fire-type moves from executing. This weather remains in effect until this Ability is no longer active for any Pokemon, or the weather is changed by the Delta Stream or Desolate Land Abilities.",
+    "desc": "On switch-in, the weather becomes Heavy Rain, which includes all the effects of Rain and prevents damaging Fire-type moves from executing. This weather remains in effect until this Ability is no longer active for any Pokemon, or the weather is changed by the Delta Stream or Desolate Land Abilities.",
     "shortDesc": "On switch-in, heavy rain begins until this Ability is not active in battle."
   },
   "prismarmor": {
@@ -1925,8 +1925,8 @@
     "name": "Protean",
     "rating": 4,
     "num": 168,
-    "desc": "This Pokemon's type changes to match the type of the move it is about to use. This effect comes after all effects that change a move's type. This effect can only happen once per switch-in, and only if this Pokemon is not Terastallized.",
-    "shortDesc": "This Pokemon's type changes to the type of the move it is using. Once per switch-in."
+    "desc": "This Pokemon's type changes to match the type of the move it is about to use. This effect comes after all effects that change a move's type.",
+    "shortDesc": "This Pokemon's type changes to match the type of the move it is about to use."
   },
   "protosynthesis": {
     "condition": {
@@ -1967,7 +1967,7 @@
     "rating": 3.5,
     "num": 244,
     "desc": "This Pokemon's sound-based moves have their power multiplied by 1.3. This Pokemon takes halved damage from sound-based moves.",
-    "shortDesc": "This Pokemon receives 1/2 damage from sound moves. Its own have 1.3x power."
+    "shortDesc": "This Pokemon receives 1/2 damage from sound moves. Its own have 1.3× power."
   },
   "purepower": {
     "onModifyAtkPriority": 5,
@@ -2037,23 +2037,23 @@
     "rating": 2.5,
     "num": 95,
     "desc": "If this Pokemon has a non-volatile status condition, its Speed is multiplied by 1.5. This Pokemon ignores the paralysis effect of halving Speed.",
-    "shortDesc": "If this Pokemon is statused, its Speed is 1.5x; ignores Speed drop from paralysis."
+    "shortDesc": "If this Pokemon is statused, its Speed is 1.5×; ignores Speed drop from paralysis."
   },
   "raindish": {
     "flags": {},
     "name": "Rain Dish",
     "rating": 1.5,
     "num": 44,
-    "desc": "If Rain Dance is active, this Pokemon restores 1/16 of its maximum HP, rounded down, at the end of each turn. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
-    "shortDesc": "If Rain Dance is active, this Pokemon heals 1/16 of its max HP each turn."
+    "desc": "If Rain is active, this Pokemon restores 1/16 of its maximum HP, rounded down, at the end of each turn. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+    "shortDesc": "If Rain is active, this Pokemon heals 1/16 of its max HP each turn."
   },
   "rattled": {
     "flags": {},
     "name": "Rattled",
     "rating": 1,
     "num": 155,
-    "desc": "This Pokemon's Speed is raised by 1 stage if hit by a Bug-, Dark-, or Ghost-type attack, or if an opposing Pokemon affected this Pokemon with the Intimidate or Illuminate Abilities.",
-    "shortDesc": "Speed is raised 1 stage if hit by a Bug-, Dark-, or Ghost-type attack, or if Intimidated or Illuminated."
+    "desc": "This Pokemon's Speed is raised by 1 stage if hit by a Bug-, Dark-, or Ghost-type attack, or if an opposing Pokemon affected this Pokemon with the Intimidate Ability.",
+    "shortDesc": "Speed is raised 1 stage if hit by a Bug-, Dark-, or Ghost-type attack, or Intimidated."
   },
   "receiver": {
     "flags": {
@@ -2065,7 +2065,7 @@
     "name": "Receiver",
     "rating": 0,
     "num": 222,
-    "desc": "This Pokemon copies the Ability of an ally that faints. Abilities that cannot be copied are As One, Battle Bond, Comatose, Commander, Disguise, Embody Aspect, Flower Gift, Forecast, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Poison Puppeteer, Power Construct, Power of Alchemy, Protosynthesis, Quark Drive, Receiver, RKS System, Schooling, Shields Down, Stance Change, Tera Shell, Tera Shift, Teraform Zero, Trace, Wonder Guard, Zen Mode, and Zero to Hero.",
+    "desc": "This Pokemon copies the Ability of an ally that faints. Abilities that cannot be copied are As One, Battle Bond, Comatose, Disguise, Flower Gift, Forecast, Gulp Missile, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Power Construct, Power of Alchemy, Receiver, RKS System, Schooling, Shields Down, Stance Change, Trace, Wonder Guard, and Zen Mode.",
     "shortDesc": "This Pokemon copies the Ability of an ally that faints."
   },
   "reckless": {
@@ -2074,8 +2074,8 @@
     "name": "Reckless",
     "rating": 3,
     "num": 120,
-    "desc": "This Pokemon's attacks with recoil or crash damage have their power multiplied by 1.2. Does not affect Struggle. This Pokemon can hit Ghost types with Normal- and Fighting-type moves.",
-    "shortDesc": "This Pokemon's attacks with recoil or crash damage have 1.2x power; not Struggle."
+    "desc": "This Pokemon's attacks with recoil or crash damage have their power multiplied by 1.2. Does not affect Struggle.",
+    "shortDesc": "This Pokemon's attacks with recoil or crash damage have 1.2× power; not Struggle."
   },
   "refrigerate": {
     "onModifyTypePriority": -1,
@@ -2085,7 +2085,7 @@
     "rating": 4,
     "num": 174,
     "desc": "This Pokemon's Normal-type moves become Ice-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
-    "shortDesc": "This Pokemon's Normal-type moves become Ice type and have 1.2x power."
+    "shortDesc": "This Pokemon's Normal-type moves become Ice type and have 1.2× power."
   },
   "regenerator": {
     "flags": {},
@@ -2112,7 +2112,7 @@
     "rating": 0,
     "num": 79,
     "desc": "This Pokemon's attacks have their power multiplied by 1.25 against targets of the same gender or multiplied by 0.75 against targets of the opposite gender. There is no modifier if either this Pokemon or the target is genderless.",
-    "shortDesc": "This Pokemon's attacks do 1.25x on same gender targets; 0.75x on opposite gender."
+    "shortDesc": "This Pokemon's attacks do 1.25× on same gender targets; 0.75× on opposite gender."
   },
   "rkssystem": {
     "flags": {
@@ -2171,7 +2171,7 @@
     "rating": 2,
     "num": 159,
     "desc": "If Sandstorm is active, this Pokemon's Ground-, Rock-, and Steel-type attacks have their power multiplied by 1.3. This Pokemon takes no damage from Sandstorm.",
-    "shortDesc": "This Pokemon's Ground/Rock/Steel attacks do 1.3x in Sandstorm; immunity to it."
+    "shortDesc": "This Pokemon's Ground/Rock/Steel attacks do 1.3× in Sandstorm; immunity to it."
   },
   "sandrush": {
     "flags": {},
@@ -2186,7 +2186,7 @@
     "name": "Sand Spit",
     "rating": 1,
     "num": 245,
-    "desc": "When this Pokemon is hit by an attack, the effect of Sandstorm begins.",
+    "desc": "When this Pokemon is hit by an attack, the effect of Sandstorm begins. This effect comes after the effects of Max and G-Max Moves.",
     "shortDesc": "When this Pokemon is hit by an attack, the effect of Sandstorm begins."
   },
   "sandstream": {
@@ -2206,7 +2206,7 @@
     "rating": 1.5,
     "num": 8,
     "desc": "If Sandstorm is active, the accuracy of moves used against this Pokemon is multiplied by 0.8. This Pokemon takes no damage from Sandstorm.",
-    "shortDesc": "If Sandstorm is active, this Pokemon's evasiveness is 1.25x; immunity to Sandstorm."
+    "shortDesc": "If Sandstorm is active, this Pokemon's evasiveness is 1.25×; immunity to Sandstorm."
   },
   "sapsipper": {
     "onTryHitPriority": 1,
@@ -2241,8 +2241,8 @@
     "name": "Scrappy",
     "rating": 3,
     "num": 113,
-    "desc": "This Pokemon can hit Ghost types with Normal- and Fighting-type moves. This Pokemon is immune to the effect of the Intimidate and Illuminate Abilities.",
-    "shortDesc": "Fighting, Normal moves hit Ghost. Immune to Intimidate and Illuminate."
+    "desc": "This Pokemon can hit Ghost types with Normal- and Fighting-type moves. This Pokemon is immune to the effect of the Intimidate Ability.",
+    "shortDesc": "Fighting, Normal moves hit Ghost. Immune to Intimidate."
   },
   "screencleaner": {
     "flags": {},
@@ -2310,8 +2310,8 @@
     "name": "Sheer Force",
     "rating": 3.5,
     "num": 125,
-    "desc": "This Pokemon's attacks with secondary effects have their power multiplied by 1.3, but the secondary effects are removed. If a secondary effect was removed, it also removes the user's Life Orb recoil and Shell Bell recovery, and prevents the target's Anger Shell, Berserk, Color Change, Emergency Exit, Pickpocket, Wimp Out, Red Card, Eject Button, Kee Berry, and Maranga Berry from activating.",
-    "shortDesc": "This Pokemon's attacks with secondary effects have 1.3x power; nullifies the effects."
+    "desc": "This Pokemon's attacks with secondary effects have their power multiplied by 1.3, but the secondary effects are removed. If a secondary effect was removed, it also removes the user's Life Orb recoil and Shell Bell recovery, and prevents the target's Berserk, Color Change, Emergency Exit, Pickpocket, Wimp Out, Red Card, Eject Button, Kee Berry, and Maranga Berry from activating.",
+    "shortDesc": "This Pokemon's attacks with secondary effects have 1.3× power; nullifies the effects."
   },
   "shellarmor": {
     "onCriticalHit": false,
@@ -2331,7 +2331,7 @@
     "name": "Shield Dust",
     "rating": 2,
     "num": 19,
-    "desc": "This Pokemon is not affected by the secondary effect of another Pokemon's attack.",
+    "desc": "This Pokemon is not affected by the secondary effect of another Pokemon's attack. Attacks with secondary effects that are prevented include those with a chance (even 100%) to paralyze, sleep, freeze, burn, poison, confuse, cause this Pokemon to flinch, cause this Pokemon's stat stages to be lowered, as well as Anchor Shot, Eerie Spell, Fling, Spirit Shackle, and Throat Chop. The effect of Sparkling Aria is prevented if this Pokemon is the only target. Secondary effects added by King's Rock, Razor Fang, and the Poison Touch and Stench Abilities are also prevented against this Pokemon.",
     "shortDesc": "This Pokemon is not affected by the secondary effect of another Pokemon's attack."
   },
   "shieldsdown": {
@@ -2395,8 +2395,8 @@
     "name": "Slush Rush",
     "rating": 3,
     "num": 202,
-    "desc": "If Snow is active, this Pokemon's Speed is doubled.",
-    "shortDesc": "If Snow is active, this Pokemon's Speed is doubled."
+    "desc": "If Hail is active, this Pokemon's Speed is doubled.",
+    "shortDesc": "If Hail is active, this Pokemon's Speed is doubled."
   },
   "sniper": {
     "flags": {},
@@ -2414,16 +2414,16 @@
     "name": "Snow Cloak",
     "rating": 1.5,
     "num": 81,
-    "desc": "If Snow is active, the accuracy of moves used against this Pokemon is multiplied by 0.8.",
-    "shortDesc": "If Snow is active, this Pokemon's evasiveness is 1.25x."
+    "desc": "If Hail is active, the accuracy of moves used against this Pokemon is multiplied by 0.8. This Pokemon takes no damage from Hail.",
+    "shortDesc": "If Hail is active, this Pokemon's evasiveness is 1.25×; immunity to Hail."
   },
   "snowwarning": {
     "flags": {},
     "name": "Snow Warning",
     "rating": 4,
     "num": 117,
-    "desc": "On switch-in, this Pokemon summons Snow.",
-    "shortDesc": "On switch-in, this Pokemon summons Snow."
+    "desc": "On switch-in, this Pokemon summons Hail.",
+    "shortDesc": "On switch-in, this Pokemon summons Hail."
   },
   "solarpower": {
     "onModifySpAPriority": 5,
@@ -2431,8 +2431,8 @@
     "name": "Solar Power",
     "rating": 2,
     "num": 94,
-    "desc": "If Sunny Day is active, this Pokemon's Special Attack is multiplied by 1.5 and it loses 1/8 of its maximum HP, rounded down, at the end of each turn. These effects are prevented if the Pokemon is holding a Utility Umbrella.",
-    "shortDesc": "If Sunny Day is active, this Pokemon's Sp. Atk is 1.5x; loses 1/8 max HP per turn."
+    "desc": "If Sun is active, this Pokemon's Special Attack is multiplied by 1.5 and it loses 1/8 of its maximum HP, rounded down, at the end of each turn. These effects are prevented if the Pokemon is holding a Utility Umbrella.",
+    "shortDesc": "If Sun is active, this Pokemon's Sp. Atk is 1.5×; loses 1/8 max HP per turn."
   },
   "solarveil": {
     "onModifySpAPriority": 5,
@@ -2631,7 +2631,7 @@
     "rating": 3.5,
     "num": 173,
     "desc": "This Pokemon's bite-based attacks have their power multiplied by 1.5.",
-    "shortDesc": "This Pokemon's bite-based attacks have 1.5x power. Bug Bite is not boosted."
+    "shortDesc": "This Pokemon's bite-based attacks have 1.5× power. Bug Bite is not boosted."
   },
   "sturdy": {
     "onDamagePriority": -30,
@@ -2705,7 +2705,7 @@
     "rating": 2,
     "num": 68,
     "desc": "When this Pokemon has 1/3 or less of its maximum HP, rounded down, its offensive stat is multiplied by 1.5 while using a Bug-type attack.",
-    "shortDesc": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5x with Bug attacks."
+    "shortDesc": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Bug attacks."
   },
   "infestate": {
     "onResidualOrder": 5,
@@ -2732,8 +2732,8 @@
     "name": "Swift Swim",
     "rating": 3,
     "num": 33,
-    "desc": "If Rain Dance is active, this Pokemon's Speed is doubled. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
-    "shortDesc": "If Rain Dance is active, this Pokemon's Speed is doubled."
+    "desc": "If Rain is active, this Pokemon's Speed is doubled. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+    "shortDesc": "If Rain is active, this Pokemon's Speed is doubled."
   },
   "symbiosis": {
     "flags": {},
@@ -2748,7 +2748,7 @@
     "name": "Synchronize",
     "rating": 2,
     "num": 28,
-    "desc": "If another Pokemon burns, paralyzes, poisons, or badly poisons this Pokemon, that Pokemon receives the same non-volatile status condition. Outside of battle, if the leading Pokemon in at the front of the party, this increases the likeliness of the Pokemon sharing the same nature by 50%, excluding gift Pokemon.",
+    "desc": "If another Pokemon burns, paralyzes, poisons, or badly poisons this Pokemon, that Pokemon receives the same non-volatile status condition.",
     "shortDesc": "If another Pokemon burns/poisons/paralyzes this Pokemon, it also gets that status."
   },
   "swordofruin": {
@@ -2793,7 +2793,7 @@
     "rating": 3.5,
     "num": 101,
     "desc": "This Pokemon's moves of 60 power or less have their power multiplied by 1.5, including Struggle. This effect comes after a move's effect changes its own power.",
-    "shortDesc": "This Pokemon's moves of 60 power or less have 1.5x power, including Struggle."
+    "shortDesc": "This Pokemon's moves of 60 power or less have 1.5× power, including Struggle."
   },
   "telepathy": {
     "flags": {
@@ -2855,7 +2855,7 @@
     "name": "Teravolt",
     "rating": 3,
     "num": 164,
-    "desc": "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Armor Tail, Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Earth Eater, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Good as Gold, Grass Pelt, Guard Dog, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Illuminate, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mind's Eye, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Purifying Salt, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Tera Shell, Thermal Exchange, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, Well-Baked Body, White Smoke, Wind Rider, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
+    "desc": "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Grass Pelt, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
     "shortDesc": "This Pokemon's moves and their effects ignore the Abilities of other Pokemon."
   },
   "thermalexchange": {
@@ -2896,7 +2896,7 @@
     "rating": 2,
     "num": 67,
     "desc": "When this Pokemon has 1/3 or less of its maximum HP, rounded down, its offensive stat is multiplied by 1.5 while using a Water-type attack.",
-    "shortDesc": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5x with Water attacks."
+    "shortDesc": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Water attacks."
   },
   "toughclaws": {
     "onBasePowerPriority": 21,
@@ -2914,7 +2914,7 @@
     "rating": 3,
     "num": 137,
     "desc": "While this Pokemon is poisoned, the power of its physical attacks is multiplied by 1.5.",
-    "shortDesc": "While this Pokemon is poisoned, its physical attacks have 1.5x power."
+    "shortDesc": "While this Pokemon is poisoned, its physical attacks have 1.5× power."
   },
   "toxicchain": {
     "flags": {},
@@ -2942,7 +2942,7 @@
     "name": "Trace",
     "rating": 2.5,
     "num": 36,
-    "desc": "On switch-in, this Pokemon copies a random opposing Pokemon's Ability. Abilities that cannot be copied are As One, Battle Bond, Comatose, Commander, Disguise, Embody Aspect, Flower Gift, Forecast, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Poison Puppeteer, Power Construct, Power of Alchemy, Protosynthesis, Quark Drive, Receiver, RKS System, Schooling, Shields Down, Stance Change, Teraform Zero, Tera Shell, Tera Shift, Trace, Zen Mode, and Zero to Hero. If no opposing Pokemon has an Ability that can be copied, this Ability will activate as soon as one does.",
+    "desc": "On switch-in, this Pokemon copies a random opposing Pokemon's Ability. Abilities that cannot be copied are As One, Battle Bond, Comatose, Disguise, Flower Gift, Forecast, Gulp Missile, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Power Construct, Power of Alchemy, Receiver, RKS System, Schooling, Shields Down, Stance Change, Trace, and Zen Mode. If no opposing Pokemon has an Ability that can be copied, this Ability will activate as soon as one does.",
     "shortDesc": "On switch-in, or when it can, this Pokemon copies a random adjacent foe's Ability."
   },
   "transistor": {
@@ -2952,8 +2952,8 @@
     "name": "Transistor",
     "rating": 3.5,
     "num": 262,
-    "desc": "This Pokemon's offensive stat is multiplied by 1.3 while using an Electric-type attack.",
-    "shortDesc": "This Pokemon's offensive stat is multiplied by 1.3 while using an Electric-type attack."
+    "desc": "This Pokemon's offensive stat is multiplied by 1.5 while using an Electric-type attack.",
+    "shortDesc": "This Pokemon's offensive stat is multiplied by 1.5 while using an Electric-type attack."
   },
   "triage": {
     "flags": {},
@@ -2978,7 +2978,7 @@
     "name": "Turboblaze",
     "rating": 3,
     "num": 163,
-    "desc": "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Armor Tail, Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Earth Eater, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Good as Gold, Grass Pelt, Guard Dog, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Illuminate, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mind's Eye, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Purifying Salt, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Tera Shell, Thermal Exchange, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, Well-Baked Body, White Smoke, Wind Rider, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
+    "desc": "This Pokemon's moves and their effects ignore certain Abilities of other Pokemon. The Abilities that can be negated are Aroma Veil, Aura Break, Battle Armor, Big Pecks, Bulletproof, Clear Body, Contrary, Damp, Dazzling, Disguise, Dry Skin, Filter, Flash Fire, Flower Gift, Flower Veil, Fluffy, Friend Guard, Fur Coat, Grass Pelt, Heatproof, Heavy Metal, Hyper Cutter, Ice Face, Ice Scales, Immunity, Inner Focus, Insomnia, Keen Eye, Leaf Guard, Levitate, Light Metal, Lightning Rod, Limber, Magic Bounce, Magma Armor, Marvel Scale, Mirror Armor, Motor Drive, Multiscale, Oblivious, Overcoat, Own Tempo, Pastel Veil, Punk Rock, Queenly Majesty, Sand Veil, Sap Sipper, Shell Armor, Shield Dust, Simple, Snow Cloak, Solid Rock, Soundproof, Sticky Hold, Storm Drain, Sturdy, Suction Cups, Sweet Veil, Tangled Feet, Telepathy, Thick Fat, Unaware, Vital Spirit, Volt Absorb, Water Absorb, Water Bubble, Water Veil, White Smoke, Wonder Guard, and Wonder Skin. This affects every other Pokemon on the field, whether or not it is a target of this Pokemon's move, and whether or not their Ability is beneficial to this Pokemon.",
     "shortDesc": "This Pokemon's moves and their effects ignore the Abilities of other Pokemon."
   },
   "unaware": {
@@ -3013,8 +3013,8 @@
     "name": "Unseen Fist",
     "rating": 2,
     "num": 260,
-    "desc": "This Pokemon's contact moves can hit through the target's protection for 1/4 of the damage they would have dealt. Effects other than the target's protection still occur.",
-    "shortDesc": "This Pokemon's contact moves hit through protection for 1/4 damage; other effects still occur."
+    "desc": "This Pokemon's contact moves ignore the target's protection, except Max Guard.",
+    "shortDesc": "This Pokemon's contact moves ignore the target's protection, except Max Guard."
   },
   "vesselofruin": {
     "flags": {},
@@ -3058,7 +3058,7 @@
     "name": "Wandering Spirit",
     "rating": 2.5,
     "num": 254,
-    "desc": "Pokemon making contact with this Pokemon have their Ability swapped with this one. Does not affect Pokemon with the Abilities As One, Battle Bond, Comatose, Commander, Disguise, Embody Aspect, Hunger Switch, Ice Face, Illusion, Multitype, Neutralizing Gas, Poison Puppeteer, Power Construct, Protosynthesis, Quark Drive, RKS System, Schooling, Shields Down, Stance Change, Tera Shell, Tera Shift, Teraform Zero, Wonder Guard, Zen Mode, or Zero to Hero.",
+    "desc": "Pokemon making contact with this Pokemon have their Ability swapped with this one. Does not affect Pokemon with the Abilities As One, Battle Bond, Comatose, Disguise, Gulp Missile, Hunger Switch, Ice Face, Illusion, Multitype, Neutralizing Gas, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Wonder Guard, or Zen Mode.",
     "shortDesc": "Pokemon making contact with this Pokemon have their Ability swapped with this one."
   },
   "waterabsorb": {
@@ -3081,7 +3081,7 @@
     "rating": 4.5,
     "num": 199,
     "desc": "This Pokemon's offensive stat is doubled while using a Water-type attack. If a Pokemon uses a Fire-type attack against this Pokemon, that Pokemon's offensive stat is halved when calculating the damage to this Pokemon. This Pokemon cannot be burned. Gaining this Ability while burned cures it.",
-    "shortDesc": "This Pokemon's Water power is 2x; it can't be burned; Fire power against it is halved."
+    "shortDesc": "This Pokemon's Water power is 2×; it can't be burned; Fire power against it is halved."
   },
   "watercompaction": {
     "flags": {},
@@ -3089,7 +3089,7 @@
     "rating": 1.5,
     "num": 195,
     "desc": "This Pokemon's Defense is raised 2 stages after it is hit by a Water-type move.",
-    "shortDesc": "This Pokemon's Defense is raised 2 stages after it is hit by a Water-type move."
+    "shortDesc": "This Pokemon's Defense is raised 2 stages after it is damaged by a Water-type move."
   },
   "waterveil": {
     "flags": {
